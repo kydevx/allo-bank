@@ -1,0 +1,10 @@
+server:
+  port: 4000
+spring:
+  application:
+    name: "Allo Bank - Kenedy Nopriansyah"
+frankfurter:
+  api:
+    base-url: https://api.frankfurter.app
+app:
+  github-username: allowbankdev
